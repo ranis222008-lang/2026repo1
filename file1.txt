@@ -1,3 +1,7 @@
 first line
 second line
+<<<<<<< HEAD
 fourth line
+=======
+third line
+>>>>>>> 3a9602f (fb1 changes)
